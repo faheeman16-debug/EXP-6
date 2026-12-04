@@ -46,60 +46,26 @@ In practice, a small residual voltage is observed at the null position due to ca
 4. Always start each set of readings from the null position.
 
 ## CIRCUIT DIAGRAM
+![alt text](20261204_231426.jpg)
 
-*[ Insert the LVDT construction / circuit diagram here ]*
-
-**Figure 1:** LVDT – construction and circuit diagram
 
 ## SIMULATION USING VIRTUAL LAB
 
 Paste screenshots from the Virtual Lab showing the input voltage and frequency setting, the core position and the output voltage.
 
 ### A. Positive displacement of core
+![alt text](<Screenshot 2026-12-04 232742.png>)
 
-*[ Paste the Virtual Lab screenshot – positive displacement ]*
-
-**Figure 2:** Virtual Lab – positive displacement of core
 
 ### B. Negative displacement of core
+![alt text](<Screenshot 2026-12-04 232742.png>)
 
-*[ Paste the Virtual Lab screenshot – negative displacement ]*
-
-**Figure 3:** Virtual Lab – negative displacement of core
 
 ## OBSERVATION TABLE
 
-**Input voltage Vin = ______ V      Frequency f = ______ Hz      Null voltage = ______ V**
+**Input voltage Vin = ____5__ V      Frequency f = ___1000___ Hz      Null voltage = __7____ V**
 
-### A. Positive displacement of core
 
-| S. No. | Displacement x (mm) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
-
-### B. Negative displacement of core
-
-| S. No. | Displacement x (mm) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
 
 ## FORMULA
 
@@ -110,10 +76,8 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 ## MODEL GRAPH
 
 ### Displacement vs output voltage (positive and negative directions)
-
-*[ Paste / draw the displacement vs output voltage graph here ]*
-
-**Figure 4:** LVDT characteristics
+![alt text](20261204_231430.jpg)
+![alt text](20261204_231434.jpg)
 
 ## RESULT
 
